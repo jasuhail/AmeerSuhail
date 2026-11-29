@@ -1,21 +1,31 @@
-# Ameer Suhail Digital Resume
+# Ameer Suhail – Portfolio
 
-A digital resume website built based on the content from my personal REAL [![Netlify Status](https://api.netlify.com/api/v1/badges/69200f36-c518-414e-9a1b-a5d4527b462a/deploy-status)](https://app.netlify.com/projects/stately-bombolone-85f779/deploys)
+Personal portfolio of **Ameer Suhail**, Senior Cloud & DevSecOps Architect (Azure & AWS | Kubernetes, Terraform, GitOps and Platform Engineering).
 
-## Deploy your own digital resume
+🔗 Live site: https://jasuhail.github.io/AmeerSuhail/
 
-1. clone repo `git clone https://github.com/jasuhail/Resume1Test` & update content to represent your information
-2. Create a new github repo
-3. Commit and push to github.
+## Stack
+
+- Single static page: `index.html` (HTML, CSS and a little vanilla JS, no build step)
+- Hosted on GitHub Pages (deploy from `main`), also deployable to Netlify
+- Container image based on the official `nginx:alpine`
+
+## Run locally
+
+```bash
+# Plain static server
+python3 -m http.server 8080
+# or with Docker
+docker build -t ameer-portfolio .
+docker run --rm -p 8080:80 ameer-portfolio
+```
+
+Then open http://localhost:8080.
+
+## Structure
 
 ```
-git add .
-git commit -m "your commit notes"
-git push -u origin main
+index.html            # the whole site
+assets/images/        # profile photo and favicon
+Dockerfile            # nginx:alpine image serving the site
 ```
-
-4. Publish with github pages
-
-Once you've added your project to GitHub, you can publish by going to the `settings` tab from your repo (this should be in the top right corner), then select `pages` (this should be towards the bottom left).
-
-From here make sure you have "deploy from branch" selected and save your settings. Once saved, it should take a few minutes to generate and display your new live GitHub pages url.
