@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#0b1f33" />
 <title>Ameer Suhail | Senior Cloud &amp; DevSecOps Architect</title>
 <meta name="description" content="Ameer Suhail - Senior Cloud & DevSecOps Architect based in Bahrain. Azure & AWS, Kubernetes, Terraform, GitOps and Platform Engineering. 9+ years IT, 6.5+ years cloud." />
 <meta name="author" content="Ameer Suhail" />
@@ -13,129 +14,122 @@
 <meta property="og:title" content="Ameer Suhail | Senior Cloud &amp; DevSecOps Architect" />
 <meta property="og:description" content="Azure &amp; AWS | Kubernetes, Terraform, GitOps and Platform Engineering. Based in Bahrain, open to roles across the GCC." />
 <meta property="og:url" content="https://jasuhail.github.io/AmeerSuhail/" />
-<meta property="og:image" content="https://jasuhail.github.io/AmeerSuhail/assets/images/profile_pic.JPG" />
+<meta property="og:image" content="https://jasuhail.github.io/AmeerSuhail/assets/images/profile_pic.jpg" />
 <meta name="twitter:card" content="summary" />
 
 <link rel="icon" href="./assets/images/favicon.jpg" type="image/jpeg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <style>
   *, *::before, *::after { box-sizing: border-box; }
   :root {
-    --bg1: #0a0f24; --bg2: #1a1e3a; --card: #283462; --card-2: #222a54;
-    --text: #e1e6ef; --muted: #a9b0cc; --accent: #ff6f61; --accent-soft: #ffb3a7;
-    --link: #4db8ff; --heading: #fecdd3;
+    --bg: #0b1f33; --bg-2: #0e2740; --card: #12304a; --card-2: #163a57; --line: #22496b;
+    --text: #e8edf3; --muted: #9fb3c8; --heading: #f5f1e8;
+    --gold: #d4a24c; --gold-soft: #e6c27a; --teal: #5dcaa5; --teal-bg: #123a4f;
   }
   html { scroll-behavior: smooth; }
   body {
     margin: 0;
     font-family: 'Inter', system-ui, sans-serif;
-    background: linear-gradient(135deg, var(--bg1), var(--bg2)) fixed;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%) fixed;
     color: var(--text);
-    line-height: 1.6;
+    line-height: 1.65;
     -webkit-font-smoothing: antialiased;
   }
-  a { color: var(--link); text-decoration: none; transition: color .2s ease; }
-  a:hover { color: var(--accent); }
-  /* Visible keyboard focus everywhere */
-  :focus-visible { outline: 3px solid var(--link); outline-offset: 3px; border-radius: 6px; }
+  a { color: var(--teal); text-decoration: none; transition: color .2s ease; }
+  a:hover { color: var(--gold-soft); }
+  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
 
-  #container-main { max-width: 920px; margin: 40px auto 80px; padding: 0 20px; }
-  h1, h2, h3 { margin-top: 0; font-weight: 900; color: #f9fafc; }
+  #container-main { max-width: 920px; margin: 48px auto 80px; padding: 0 20px; }
+  h1, h2, h3 { margin-top: 0; color: var(--heading); }
   h2 {
-    font-size: 1.75rem; margin-bottom: 22px; padding-bottom: 10px;
-    border-bottom: 2px solid var(--accent); color: var(--heading);
+    font-size: 1.5rem; font-weight: 700; letter-spacing: .01em;
+    margin-bottom: 22px; padding-bottom: 10px; border-bottom: 1px solid var(--line);
+    position: relative;
   }
-  h4 { margin: 20px 0 10px; color: var(--accent-soft); font-size: 1.05rem; }
+  h2::after { content: ""; position: absolute; left: 0; bottom: -1px; width: 56px; height: 2px; background: var(--gold); }
+  h4 { margin: 20px 0 10px; color: var(--gold-soft); font-size: 1rem; letter-spacing: .02em; }
   .section-page { margin-bottom: 52px; }
 
   /* Hero */
-  #wrapper-hero { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+  #wrapper-hero { display: flex; gap: 32px; align-items: center; flex-wrap: wrap; }
   #profile-pic {
-    width: 136px; height: 136px; border-radius: 50%; object-fit: cover;
-    border: 4px solid var(--accent); flex-shrink: 0;
-    box-shadow: 0 0 18px rgb(255 111 97 / .5);
+    width: 150px; height: 150px; border-radius: 50%; object-fit: cover; object-position: 50% 15%;
+    border: 3px solid var(--gold); flex-shrink: 0; background: var(--card);
   }
   #hero-text-container { flex: 1; min-width: 260px; }
-  #user-name { font-size: 2.6rem; color: var(--accent); margin-bottom: 4px; letter-spacing: -.02em; }
-  #title { font-size: 1.1rem; font-weight: 700; color: #cbd5f7; margin: 0 0 10px; }
-  #location { color: var(--muted); margin: 0 0 8px; }
-  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 6px; padding: 0; list-style: none; }
-  .badges li {
-    background: var(--card-2); border: 1px solid #3a4a8a; color: #dbe4f7;
-    padding: 4px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600;
-  }
-  #email-link { display: inline-block; margin-top: 8px; font-weight: 700; font-size: 1.05rem; }
+  #location { color: var(--gold); font-size: .85rem; letter-spacing: .06em; text-transform: uppercase; margin: 0 0 6px; }
+  #user-name { font-size: 2.7rem; font-weight: 800; margin-bottom: 4px; letter-spacing: -.02em; }
+  #title { font-size: 1.08rem; font-weight: 500; color: var(--muted); margin: 0 0 12px; }
+  .badges { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0 8px; padding: 0; list-style: none; }
+  .badges li { background: var(--teal-bg); color: var(--teal); padding: 4px 12px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
+  #email-link { display: inline-block; margin-top: 6px; font-weight: 600; }
 
   /* Buttons row */
-  #socials-list { display: flex; gap: 16px; flex-wrap: wrap; }
+  #socials-list { display: flex; gap: 12px; flex-wrap: wrap; }
   #socials-list a, #socials-list button {
-    background-color: var(--card-2); padding: 12px 22px; border-radius: 12px;
-    font: 700 1rem 'Inter', sans-serif; color: var(--heading); border: 1px solid #3a4a8a;
-    cursor: pointer; transition: background-color .2s ease, color .2s ease;
+    background: transparent; padding: 11px 22px; border-radius: 10px;
+    font: 600 1rem 'Inter', sans-serif; color: var(--heading); border: 1px solid var(--line);
+    cursor: pointer; transition: background-color .2s ease, border-color .2s ease, color .2s ease;
   }
-  #socials-list a:hover, #socials-list button:hover { background-color: var(--accent); color: #fff; }
+  #socials-list a:hover, #socials-list button:hover { border-color: var(--gold); color: var(--gold-soft); }
+  #socials-list #resume-button { background: var(--gold); border-color: var(--gold); color: #2a1c05; }
+  #socials-list #resume-button:hover { background: var(--gold-soft); color: #2a1c05; }
 
   /* Dialog */
   #emailForm {
-    border: none; border-radius: 20px; padding: 28px 32px; width: 380px; max-width: 92vw;
-    background: var(--card-2); color: var(--text); box-shadow: 0 8px 40px rgb(255 111 97 / .5);
+    border: 1px solid var(--line); border-radius: 18px; padding: 28px 30px; width: 380px; max-width: 92vw;
+    background: var(--card); color: var(--text);
   }
-  #emailForm::backdrop { background: rgb(5 8 20 / .7); }
+  #emailForm::backdrop { background: rgb(4 12 22 / .75); }
   #emailForm form { display: flex; flex-direction: column; }
-  #emailForm h3 { color: var(--accent); text-align: center; font-size: 1.5rem; margin-bottom: 4px; }
-  #formDesc { color: #f7d6d0; font-size: .9rem; text-align: center; margin: 0 0 8px; }
-  label { margin: 14px 0 6px; font-weight: 700; font-size: .95rem; }
+  #emailForm h3 { color: var(--heading); text-align: center; font-size: 1.4rem; margin-bottom: 4px; }
+  #formDesc { color: var(--muted); font-size: .9rem; text-align: center; margin: 0 0 8px; }
+  label { margin: 14px 0 6px; font-weight: 600; font-size: .92rem; }
   input {
-    padding: 12px 14px; border-radius: 10px; border: 2px solid #354a9d;
-    background: var(--bg1); color: #f0f4ff; font-size: 1rem;
+    padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line);
+    background: var(--bg); color: var(--text); font-size: 1rem;
   }
-  input:focus { border-color: var(--accent); }
+  input:focus { border-color: var(--gold); }
   .btn {
-    margin-top: 22px; padding: 13px 0; border: none; border-radius: 12px;
-    font: 900 1.05rem 'Inter', sans-serif; color: #fff; cursor: pointer;
-    background: linear-gradient(90deg, #009cff 0%, var(--accent) 100%);
+    margin-top: 22px; padding: 13px 0; border: none; border-radius: 10px;
+    font: 700 1rem 'Inter', sans-serif; color: #2a1c05; background: var(--gold); cursor: pointer;
   }
-  .btn.cancel { margin-top: 12px; background: #354a9d; color: #dbe4f7; }
+  .btn:hover { background: var(--gold-soft); }
+  .btn.cancel { margin-top: 10px; background: transparent; border: 1px solid var(--line); color: var(--muted); }
   .form-note { font-size: .85rem; color: var(--muted); margin: 14px 0 0; text-align: center; }
-  .form-error { color: var(--accent-soft); font-size: .9rem; margin: 10px 0 0; min-height: 1.2em; }
+  .form-error { color: var(--gold-soft); font-size: .9rem; margin: 10px 0 0; min-height: 1.2em; }
 
   /* Lists and cards */
-  .card {
-    background: var(--card); border-radius: 16px; padding: 20px 26px; margin-bottom: 18px;
-    box-shadow: 0 2px 12px rgb(255 111 97 / .2);
-  }
   #strengths { display: flex; flex-wrap: wrap; gap: 10px; padding: 0; list-style: none; }
-  #strengths li {
-    background: var(--card); padding: 8px 16px; border-radius: 12px; font-weight: 600;
-    border-left: 3px solid var(--accent);
-  }
-  #wrapper-techstack-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
-  .card-techstack { background: var(--card); padding: 18px 22px; border-radius: 16px; font-size: .95rem; }
-  .card-techstack strong { display: block; color: var(--accent-soft); margin-bottom: 6px; font-size: 1rem; }
+  #strengths li { background: var(--card); padding: 8px 16px; border-radius: 10px; font-weight: 500; border: 1px solid var(--line); }
+  #wrapper-techstack-items { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card-techstack { background: var(--card); padding: 18px 22px; border-radius: 14px; font-size: .95rem; border: 1px solid var(--line); color: var(--muted); }
+  .card-techstack strong { display: block; color: var(--gold-soft); margin-bottom: 6px; font-size: 1rem; }
 
-  .card-work-history { background: var(--card); border-radius: 18px; padding: 24px 30px; margin-bottom: 26px; }
-  .card-work-history h3 { color: var(--accent); font-size: 1.2rem; margin-bottom: 2px; }
-  .card-work-history .meta { color: var(--muted); font-style: italic; margin: 0 0 12px; }
-  .card-work-history .intro { color: #cbd5f7; margin: 0 0 12px; }
-  .card-work-history ul { padding-left: 22px; margin: 0; color: #d3d9ff; }
+  .card-work-history { background: var(--card); border-radius: 16px; padding: 24px 28px; margin-bottom: 22px; border: 1px solid var(--line); border-left: 3px solid var(--gold); }
+  .card-work-history h3 { color: var(--heading); font-size: 1.15rem; font-weight: 700; margin-bottom: 2px; }
+  .card-work-history .meta { color: var(--gold); font-size: .92rem; margin: 0 0 12px; }
+  .card-work-history .intro { color: var(--muted); margin: 0 0 12px; }
+  .card-work-history ul { padding-left: 22px; margin: 0; }
   .card-work-history li { margin-bottom: 10px; }
-  .key-projects li strong { color: var(--accent-soft); }
+  .card-work-history li::marker { color: var(--gold); }
+  .key-projects li strong { color: var(--teal); }
 
-  .card-project { background: var(--card); border-radius: 16px; padding: 16px 22px; margin-bottom: 14px; font-weight: 700; }
-  .card-project .meta { display: block; font-weight: 500; color: var(--muted); font-size: .9rem; margin-top: 2px; }
-  .card-project p { font-weight: 500; margin: 6px 0 0; }
-  .card-project a { color: var(--accent); text-decoration: underline; }
-  .card-project a:hover { color: #ffd0c2; }
-  .tech { color: var(--muted); font-size: .9rem; font-weight: 500; }
+  .card-project { background: var(--card); border-radius: 14px; padding: 16px 22px; margin-bottom: 12px; font-weight: 600; border: 1px solid var(--line); }
+  .card-project .meta { display: block; font-weight: 400; color: var(--muted); font-size: .9rem; margin-top: 2px; }
+  .card-project p { font-weight: 400; margin: 6px 0 0; color: var(--muted); }
+  .card-project a { color: var(--heading); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
+  .card-project a:hover { color: var(--gold-soft); }
+  .tech { color: var(--teal); font-size: .88rem; font-weight: 500; }
 
   footer { text-align: center; color: var(--muted); font-size: .85rem; margin-top: 40px; }
 
   @media (max-width: 640px) {
     #wrapper-hero { flex-direction: column; text-align: center; }
     .badges, #socials-list { justify-content: center; }
-    #user-name { font-size: 2.1rem; }
+    #user-name { font-size: 2.2rem; }
     .card-work-history { padding: 20px; }
   }
   @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
@@ -144,11 +138,11 @@
 <body>
   <main id="container-main">
     <section id="wrapper-hero" class="section-page" aria-label="Profile overview">
-      <img id="profile-pic" src="./assets/images/profile_pic.JPG" alt="Portrait of Ameer Suhail" width="136" height="136" />
+      <img id="profile-pic" src="./assets/images/profile_pic.jpg" alt="Portrait of Ameer Suhail" width="150" height="150" />
       <div id="hero-text-container">
+        <p id="location">Bahrain · Open to GCC roles · Visa sponsorship · Immediate joiner</p>
         <h1 id="user-name">Ameer Suhail</h1>
         <p id="title">Senior Cloud &amp; DevSecOps Architect | Azure &amp; AWS | Kubernetes, Terraform, GitOps and Platform Engineering</p>
-        <p id="location">📍 Bahrain · Open to roles across the GCC · Relocation with visa sponsorship · Immediate joiner</p>
         <ul class="badges" aria-label="Highlights">
           <li>Azure Solutions Architect Expert</li>
           <li>AWS Solutions Architect</li>
